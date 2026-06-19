@@ -84,6 +84,3 @@ B.Tech Computer Science (Data Science) Student
 Meerut Institute of Engineering and Technology (MIET)
 
 ⭐ If you found this project useful, consider giving it a star.
-
-⭐ If you found this project useful, consider giving it a star.
-
